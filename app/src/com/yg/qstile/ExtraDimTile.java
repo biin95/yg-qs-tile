@@ -20,7 +20,7 @@ public class ExtraDimTile extends TileService {
     private void paint(Tile t, boolean on) {
         if (t == null) return;
         t.setState(on ? Tile.STATE_ACTIVE : Tile.STATE_INACTIVE);
-        try { t.setIcon(Icon.createWithResource(this, android.R.drawable.ic_menu_edit)); } catch (Throwable e) {}
+        try { t.setIcon(Icon.createWithBitmap(TileIcons.sunLow(this))); } catch (Throwable e) {}
         t.updateTile();
     }
 
