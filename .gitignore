@@ -1,0 +1,19 @@
+# 构建产物
+out/
+*.apk
+*.apk.idsig
+*.dex
+
+# 设备私有数据 / 备份（严格去敏，禁止入库）
+*.db
+*.db.bak
+magisk.db*
+backup_*.txt
+qsval.txt
+
+# 系统 / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
